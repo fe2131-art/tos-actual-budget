@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Actual Budget TOS 7 Docker application.
+# File name MUST be: actual-budget.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget 是一款为 TerraMaster NAS 打造的自托管、注重隐私的个人记账应用。采用零基预算法跟踪收入、支出与储蓄，并以端到端加密同步——您的财务数据不会离开 NAS。基于 Actual Budget 官方 Docker 镜像（MIT 许可证）打包。首次运行时，请创建预算文件并在设置中设定服务器密码。"
+
+[zh-hk]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget 是一款為 TerraMaster NAS 打造的自託管、注重私隱的個人記賬應用。採用零基預算法跟蹤收入、支出與儲蓄，並以端到端加密同步——您的財務數據不會離開 NAS。基於 Actual Budget 官方 Docker 映像（MIT 授權）打包。首次運行時，請創建預算文件並在設置中設定服務器密碼。"
+
+[en-us]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[ko-kr]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget는 TerraMaster NAS를 위한 자체 호스팅, 개인정보 보호 우선 개인 예산 관리 앱입니다. 제로베이스 예산 방식으로 수입, 지출, 저축을 추적하고 종단간 암호화 동기화를 사용하므로 재무 데이터가 NAS를 벗어나지 않습니다. 공식 Actual Budget Docker 이미지(MIT 라이선스)로 패키징했습니다. 처음 실행할 때 예산 파일을 만들고 설정에서 서버 비밀번호를 설정하세요."
+
+[ja-jp]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget は TerraMaster NAS 向けの自宅運用・プライバシー重視の個人向け家計簿アプリです。ゼロベース予算で収入・支出・貯蓄を管理し、エンドツーエンド暗号化で同期するため、財務データが NAS の外に出ることはありません。Actual Budget 公式 Docker イメージ（MIT ライセンス）からパッケージ化しました。初回起動時に予算ファイルを作成し、設定でサーバーパスワードを設定してください。"
+
+[de-de]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget ist eine selbst gehostete, datenschutzorientierte Budget-App für Ihr TerraMaster NAS. Verfolgen Sie Einnahmen, Ausgaben und Ersparnisse mit Zero-Based Budgeting und Ende-zu-Ende-verschlüsselter Synchronisierung — Ihre Finanzdaten verlassen Ihr NAS nicht. Paketiert aus dem offiziellen Actual Budget Docker-Image (MIT-Lizenz). Legen Sie beim ersten Start eine Budgetdatei an und setzen Sie in den Einstellungen ein Serverpasswort."
+
+[fr-fr]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget est une application de budget personnel auto-hébergée et respectueuse de la vie privée pour votre TerraMaster NAS. Suivez revenus, dépenses et épargne avec la budgétisation à base zéro et une synchronisation chiffrée de bout en bout — vos données financières ne quittent jamais votre NAS. Conditionnée à partir de l'image Docker officielle d'Actual Budget (licence MIT). Au premier lancement, créez un fichier de budget et définissez un mot de passe serveur dans les Réglages."
+
+[it-it]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget è un'app di budgeting personale auto-ospitata e attenta alla privacy per il tuo TerraMaster NAS. Tieni traccia di entrate, uscite e risparmi con il budget a base zero e la sincronizzazione crittografata end-to-end: i tuoi dati finanziari non lasciano mai il NAS. Impacchettata dall'immagine Docker ufficiale di Actual Budget (licenza MIT). Al primo avvio, crea un file di budget e imposta una password del server nelle Impostazioni."
+
+[es-es]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget es una app de presupuestos personales autoalojada y centrada en la privacidad para tu TerraMaster NAS. Controla ingresos, gastos y ahorros con presupuestos de base cero y sincronización cifrada de extremo a extremo: tus datos financieros nunca salen de tu NAS. Empaquetada a partir de la imagen oficial de Docker de Actual Budget (licencia MIT). En el primer inicio, crea un archivo de presupuesto y establece una contraseña del servidor en Ajustes."
+
+[hu-hu]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[pl-pl]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget to samodzielnie hostowana, stawiająca na prywatność aplikacja do budżetowania osobistego na TerraMaster NAS. Śledź dochody, wydatki i oszczędności dzięki budżetowaniu zerowemu oraz synchronizacji szyfrowanej end-to-end — Twoje dane finansowe nigdy nie opuszczają NAS-a. Spakowana z oficjalnego obrazu Docker Actual Budget (licencja MIT). Przy pierwszym uruchomieniu utwórz plik budżetu i ustaw hasło serwera w Ustawieniach."
+
+[tr-tr]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget, TerraMaster NAS'iniz için kendi sunucunuzda barındırılan, gizlilik öncelikli kişisel bütçe uygulamasıdır. Gelir, gider ve birikimlerinizi sıfır tabanlı bütçeleme ve uçtan uca şifreli senkronizasyonla takip edin — finansal verileriniz NAS'inizden asla çıkmaz. Resmi Actual Budget Docker imajından (MIT lisansı) paketlenmiştir. İlk çalıştırmada bir bütçe dosyası oluşturun ve Ayarlar'dan bir sunucu parolası belirleyin."
+
+[ru-ru]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget — это self-hosted приложение для личного бюджета с приоритетом приватности для вашего TerraMaster NAS. Отслеживайте доходы, расходы и сбережения с помощью бюджетирования с нуля и сквозного шифрования синхронизации — ваши финансовые данные никогда не покидают NAS. Собрано из официального Docker-образа Actual Budget (лицензия MIT). При первом запуске создайте файл бюджета и задайте пароль сервера в настройках."
+
+[pt-pt]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget é uma app de orçamento pessoal autoalojada e focada na privacidade para o seu TerraMaster NAS. Acompanhe rendimentos, despesas e poupanças com orçamentação de base zero e sincronização cifrada de ponta a ponta — os seus dados financeiros nunca saem do NAS. Empacotada a partir da imagem Docker oficial do Actual Budget (licença MIT). Na primeira execução, crie um ficheiro de orçamento e defina uma palavra-passe do servidor nas Definições."
+
+[cs-cz]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[da-dk]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[nl-nl]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is een zelfgehoste, privacygerichte app voor persoonlijke budgettering voor uw TerraMaster NAS. Volg inkomsten, uitgaven en spaargeld met zero-based budgettering en end-to-end versleutelde synchronisatie — uw financiële gegevens verlaten uw NAS nooit. Verpakt vanuit de officiële Actual Budget Docker-image (MIT-licentie). Maak bij het eerste gebruik een budgetbestand aan en stel een serverwachtwoord in bij Instellingen."
+
+[nb-no]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[sv-se]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget är en egenhostad, integritetsfokuserad app för privatekonomi till din TerraMaster NAS. Följ inkomster, utgifter och sparande med nollbaserad budgetering och end-to-end-krypterad synkronisering — dina ekonomiska data lämnar aldrig din NAS. Paketerad från den officiella Actual Budget Docker-avbildningen (MIT-licens). Vid första starten skapar du en budgetfil och anger ett serverlösenord i Inställningar."
+
+[el-gr]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[ro-ro]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[th-th]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
+
+[vi-vn]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget là ứng dụng lập ngân sách cá nhân tự lưu trữ, ưu tiên quyền riêng tư cho TerraMaster NAS của bạn. Theo dõi thu nhập, chi tiêu và tiết kiệm bằng ngân sách cơ số 0 và đồng bộ mã hóa đầu cuối — dữ liệu tài chính của bạn không bao giờ rời khỏi NAS. Được đóng gói từ image Docker chính thức của Actual Budget (giấy phép MIT). Khi chạy lần đầu, hãy tạo tệp ngân sách và đặt mật khẩu máy chủ trong Cài đặt."
+
+[id-id]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget adalah aplikasi penganggaran pribadi yang di-hosting sendiri dan mengutamakan privasi untuk TerraMaster NAS Anda. Lacak pemasukan, pengeluaran, dan tabungan dengan penganggaran berbasis nol dan sinkronisasi terenkripsi ujung-ke-ujung — data keuangan Anda tidak pernah meninggalkan NAS. Dikemas dari image Docker resmi Actual Budget (lisensi MIT). Saat pertama kali dijalankan, buat file anggaran dan atur kata sandi server di Pengaturan."
+
+[ar-sa]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget هو تطبيق ميزانية شخصية مستضاف ذاتيًا ويركّز على الخصوصية لجهاز TerraMaster NAS الخاص بك. تتبّع الدخل والمصروفات والمدخرات باستخدام الميزانية الصفرية والمزامنة المشفّرة من الطرف إلى الطرف — فبياناتك المالية لا تغادر جهاز NAS أبدًا. تم تجميعه من صورة Docker الرسمية لـ Actual Budget (رخصة MIT). عند التشغيل الأول، أنشئ ملف ميزانية وعيّن كلمة مرور للخادم في الإعدادات."
+
+[he-il]
+name = "Actual Budget"
+auth = "__PUBLISHER__"
+descript = "Actual Budget is a self-hosted, privacy-first personal budgeting app for your TerraMaster NAS. Track income, expenses and savings with zero-based budgeting and end-to-end encrypted sync — your financial data never leaves your NAS. Packaged from the official Actual Budget Docker image (MIT). On first run, create a budget file and set a server password in Settings."
